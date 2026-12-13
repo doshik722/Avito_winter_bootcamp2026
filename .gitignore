@@ -1,0 +1,18 @@
+# The published project consists of source code, documentation, notebooks and model weights.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/*.py
+!/notebooks/
+!/weights/
+
+/test_*.py
+/build_*_notebooks.py
+/submission_07.py
+**/answer.csv
+**/test_answers.csv
+**/.ipynb_checkpoints/
+**/__pycache__/
+**/.env
